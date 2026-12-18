@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+<title>SCAU GIS</title>
+<path fill="#2474A1" d="M8 105 23 97 80 126 137 97 152 105 80 143Z"/>
+<path fill="#10A89B" d="M8 82 23 74 80 103 137 74 152 82 80 120Z"/>
+<path fill="#087965" d="M8 59 80 21 152 59 80 97Z"/>
+<path fill="#A6E66C" d="M48 69Q49 43 113 41Q106 78 57 74L96 51Q72 60 48 69Z"/>
+<path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M40 75Q63 61 90 54"/>
+<circle cx="90" cy="54" r="5" fill="#fff"/>
+</svg>
